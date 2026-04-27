@@ -1,0 +1,81 @@
+{
+  "metadata": {
+    "filename": "Pepsi Side View.png",
+    "image_dimensions_px": {
+      "width": 1536,
+      "height": 1024
+    },
+    "analysis_timestamp": "2026-04-23T19:28:56.178244",
+    "pipeline_version": "1.0"
+  },
+  "calibration": {
+    "pixels_per_inch": 4.3339,
+    "inches_per_pixel": 0.230738,
+    "tape_orientation": "horizontal",
+    "num_tape_dashes_detected": 16,
+    "method": "DOT red/white conspicuity tape (6-inch dash, 12-inch pitch)"
+  },
+  "printable_canvas": {
+    "bbox_px": {
+      "x": 520,
+      "y": 338,
+      "width": 954,
+      "height": 276
+    },
+    "dimensions_inches": {
+      "width": 220.12,
+      "height": 63.68
+    },
+    "dimensions_feet": {
+      "width": 18.34,
+      "height": 5.31
+    },
+    "area_sq_inches": 14018.34,
+    "area_sq_feet": 97.35
+  },
+  "classification": {
+    "result": "SINGLE_ITEM",
+    "items_to_canvas_coverage_pct": 87.68,
+    "overall_to_canvas_coverage_pct": 87.68,
+    "threshold_pct": 70.0,
+    "reasoning": "Items cover 87.7% of canvas, meeting/exceeding the 70% threshold for single-decal classification.",
+    "manufacturing_recommendation": "Produce as ONE continuous vinyl decal covering the entire canvas"
+  },
+  "detected_items": [
+    {
+      "item_id": 1,
+      "type": "single_decal",
+      "bbox_px": {
+        "x": 520,
+        "y": 338,
+        "width": 954,
+        "height": 276
+      },
+      "dimensions_inches": {
+        "width": 220.12,
+        "height": 63.68
+      },
+      "area_sq_inches": 14018.34,
+      "area_sq_feet": 97.35
+    }
+  ],
+  "overall_graphic": {
+    "bbox_px": {
+      "x": 520,
+      "y": 338,
+      "width": 954,
+      "height": 242
+    },
+    "dimensions_inches": {
+      "width": 220.12,
+      "height": 55.84
+    },
+    "area_sq_inches": 12291.45,
+    "area_sq_feet": 85.357
+  },
+  "manufacturing_summary": {
+    "number_of_decals": 1,
+    "total_vinyl_required_sq_ft": 97.35,
+    "graphic_footprint_sq_ft": 97.35
+  }
+}

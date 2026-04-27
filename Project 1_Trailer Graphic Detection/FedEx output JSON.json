@@ -1,0 +1,133 @@
+{
+  "metadata": {
+    "filename": "FedEx Back View.png",
+    "image_dimensions_px": {
+      "width": 1023,
+      "height": 680
+    },
+    "analysis_timestamp": "2026-04-23T19:11:50.269250",
+    "pipeline_version": "1.0"
+  },
+  "calibration": {
+    "pixels_per_inch": 6.1781,
+    "inches_per_pixel": 0.161861,
+    "tape_orientation": "horizontal",
+    "num_tape_dashes_detected": 5,
+    "method": "DOT red/white conspicuity tape (6-inch dash, 12-inch pitch)"
+  },
+  "printable_canvas": {
+    "bbox_px": {
+      "x": 457,
+      "y": 78,
+      "width": 323,
+      "height": 353
+    },
+    "dimensions_inches": {
+      "width": 52.28,
+      "height": 57.14
+    },
+    "dimensions_feet": {
+      "width": 4.36,
+      "height": 4.76
+    },
+    "area_sq_inches": 2987.19,
+    "area_sq_feet": 20.74
+  },
+  "classification": {
+    "result": "SET_OF_ITEMS",
+    "items_to_canvas_coverage_pct": 34.51,
+    "overall_to_canvas_coverage_pct": 51.92,
+    "threshold_pct": 70.0,
+    "reasoning": "Items cover 34.5% of canvas, below the 70% threshold for single-decal classification.",
+    "manufacturing_recommendation": "Produce as SET OF 4 INDIVIDUAL DECALS, each manufactured separately and positioned per design"
+  },
+  "detected_items": [
+    {
+      "item_id": 1,
+      "type": "individual_decal",
+      "bbox_px": {
+        "x": 457,
+        "y": 147,
+        "width": 299,
+        "height": 110
+      },
+      "dimensions_inches": {
+        "width": 48.4,
+        "height": 17.8
+      },
+      "area_sq_inches": 861.69,
+      "area_sq_feet": 5.984,
+      "num_components": 1
+    },
+    {
+      "item_id": 2,
+      "type": "individual_decal",
+      "bbox_px": {
+        "x": 637,
+        "y": 252,
+        "width": 87,
+        "height": 28
+      },
+      "dimensions_inches": {
+        "width": 14.08,
+        "height": 4.53
+      },
+      "area_sq_inches": 63.82,
+      "area_sq_feet": 0.443,
+      "num_components": 1
+    },
+    {
+      "item_id": 3,
+      "type": "individual_decal",
+      "bbox_px": {
+        "x": 463,
+        "y": 296,
+        "width": 42,
+        "height": 49
+      },
+      "dimensions_inches": {
+        "width": 6.8,
+        "height": 7.93
+      },
+      "area_sq_inches": 53.92,
+      "area_sq_feet": 0.374,
+      "num_components": 1
+    },
+    {
+      "item_id": 4,
+      "type": "individual_decal",
+      "bbox_px": {
+        "x": 640,
+        "y": 307,
+        "width": 70,
+        "height": 28
+      },
+      "dimensions_inches": {
+        "width": 11.33,
+        "height": 4.53
+      },
+      "area_sq_inches": 51.35,
+      "area_sq_feet": 0.357,
+      "num_components": 2
+    }
+  ],
+  "overall_graphic": {
+    "bbox_px": {
+      "x": 457,
+      "y": 147,
+      "width": 299,
+      "height": 198
+    },
+    "dimensions_inches": {
+      "width": 48.4,
+      "height": 32.05
+    },
+    "area_sq_inches": 1551.04,
+    "area_sq_feet": 10.771
+  },
+  "manufacturing_summary": {
+    "number_of_decals": 4,
+    "total_vinyl_required_sq_ft": 7.158,
+    "graphic_footprint_sq_ft": 10.771
+  }
+}

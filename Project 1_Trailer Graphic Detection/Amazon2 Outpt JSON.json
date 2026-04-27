@@ -1,0 +1,81 @@
+{
+  "metadata": {
+    "filename": "Amazon Side View 2.png",
+    "image_dimensions_px": {
+      "width": 1774,
+      "height": 887
+    },
+    "analysis_timestamp": "2026-04-23T19:38:53.232351",
+    "pipeline_version": "1.0"
+  },
+  "calibration": {
+    "pixels_per_inch": 3.2395,
+    "inches_per_pixel": 0.308693,
+    "tape_orientation": "horizontal",
+    "num_tape_dashes_detected": 26,
+    "method": "DOT red/white conspicuity tape (6-inch dash, 12-inch pitch)"
+  },
+  "printable_canvas": {
+    "bbox_px": {
+      "x": 485,
+      "y": 322,
+      "width": 1230,
+      "height": 231
+    },
+    "dimensions_inches": {
+      "width": 379.69,
+      "height": 71.31
+    },
+    "dimensions_feet": {
+      "width": 31.64,
+      "height": 5.94
+    },
+    "area_sq_inches": 27075.08,
+    "area_sq_feet": 188.02
+  },
+  "classification": {
+    "result": "SINGLE_ITEM",
+    "items_to_canvas_coverage_pct": 100.0,
+    "overall_to_canvas_coverage_pct": 100.0,
+    "threshold_pct": 70.0,
+    "reasoning": "Items cover 100.0% of canvas, meeting/exceeding the 70% threshold for single-decal classification.",
+    "manufacturing_recommendation": "Produce as ONE continuous vinyl decal covering the entire canvas"
+  },
+  "detected_items": [
+    {
+      "item_id": 1,
+      "type": "single_decal",
+      "bbox_px": {
+        "x": 485,
+        "y": 322,
+        "width": 1230,
+        "height": 231
+      },
+      "dimensions_inches": {
+        "width": 379.69,
+        "height": 71.31
+      },
+      "area_sq_inches": 27075.08,
+      "area_sq_feet": 188.021
+    }
+  ],
+  "overall_graphic": {
+    "bbox_px": {
+      "x": 485,
+      "y": 322,
+      "width": 1230,
+      "height": 231
+    },
+    "dimensions_inches": {
+      "width": 379.69,
+      "height": 71.31
+    },
+    "area_sq_inches": 27075.08,
+    "area_sq_feet": 188.021
+  },
+  "manufacturing_summary": {
+    "number_of_decals": 1,
+    "total_vinyl_required_sq_ft": 188.021,
+    "graphic_footprint_sq_ft": 188.021
+  }
+}

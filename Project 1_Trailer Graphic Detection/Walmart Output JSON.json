@@ -1,0 +1,133 @@
+{
+  "metadata": {
+    "filename": "Walmart Back View.png",
+    "image_dimensions_px": {
+      "width": 1578,
+      "height": 997
+    },
+    "analysis_timestamp": "2026-04-23T19:34:15.923983",
+    "pipeline_version": "1.0"
+  },
+  "calibration": {
+    "pixels_per_inch": 5.8833,
+    "inches_per_pixel": 0.169973,
+    "tape_orientation": "horizontal",
+    "num_tape_dashes_detected": 7,
+    "method": "DOT red/white conspicuity tape (6-inch dash, 12-inch pitch)"
+  },
+  "printable_canvas": {
+    "bbox_px": {
+      "x": 736,
+      "y": 103,
+      "width": 495,
+      "height": 590
+    },
+    "dimensions_inches": {
+      "width": 84.14,
+      "height": 100.28
+    },
+    "dimensions_feet": {
+      "width": 7.01,
+      "height": 8.36
+    },
+    "area_sq_inches": 8437.56,
+    "area_sq_feet": 58.59
+  },
+  "classification": {
+    "result": "SET_OF_ITEMS",
+    "items_to_canvas_coverage_pct": 30.37,
+    "overall_to_canvas_coverage_pct": 44.19,
+    "threshold_pct": 70.0,
+    "reasoning": "Items cover 30.4% of canvas, below the 70% threshold for single-decal classification.",
+    "manufacturing_recommendation": "Produce as SET OF 4 INDIVIDUAL DECALS, each manufactured separately and positioned per design"
+  },
+  "detected_items": [
+    {
+      "item_id": 1,
+      "type": "individual_decal",
+      "bbox_px": {
+        "x": 789,
+        "y": 213,
+        "width": 300,
+        "height": 109
+      },
+      "dimensions_inches": {
+        "width": 50.99,
+        "height": 18.53
+      },
+      "area_sq_inches": 944.73,
+      "area_sq_feet": 6.561,
+      "num_components": 1
+    },
+    {
+      "item_id": 2,
+      "type": "individual_decal",
+      "bbox_px": {
+        "x": 736,
+        "y": 345,
+        "width": 346,
+        "height": 107
+      },
+      "dimensions_inches": {
+        "width": 58.81,
+        "height": 18.19
+      },
+      "area_sq_inches": 1069.6,
+      "area_sq_feet": 7.428,
+      "num_components": 4
+    },
+    {
+      "item_id": 3,
+      "type": "individual_decal",
+      "bbox_px": {
+        "x": 859,
+        "y": 475,
+        "width": 250,
+        "height": 53
+      },
+      "dimensions_inches": {
+        "width": 42.49,
+        "height": 9.01
+      },
+      "area_sq_inches": 382.8,
+      "area_sq_feet": 2.658,
+      "num_components": 1
+    },
+    {
+      "item_id": 4,
+      "type": "individual_decal",
+      "bbox_px": {
+        "x": 865,
+        "y": 535,
+        "width": 238,
+        "height": 24
+      },
+      "dimensions_inches": {
+        "width": 40.45,
+        "height": 4.08
+      },
+      "area_sq_inches": 165.02,
+      "area_sq_feet": 1.146,
+      "num_components": 3
+    }
+  ],
+  "overall_graphic": {
+    "bbox_px": {
+      "x": 736,
+      "y": 213,
+      "width": 373,
+      "height": 346
+    },
+    "dimensions_inches": {
+      "width": 63.4,
+      "height": 58.81
+    },
+    "area_sq_inches": 3728.59,
+    "area_sq_feet": 25.893
+  },
+  "manufacturing_summary": {
+    "number_of_decals": 4,
+    "total_vinyl_required_sq_ft": 17.793,
+    "graphic_footprint_sq_ft": 25.893
+  }
+}
